@@ -1,0 +1,333 @@
+[
+  {
+    "id": "656955120626880512",
+    "raw_text": "correct predictions in back to the future ii",
+    "category": "non-rumor",
+    "ground_truth": {
+      "is_checkworthy": false,
+      "expected_claims": [],
+      "expected_verdict": "NOT_CHECKWORTHY"
+    }
+  },
+  {
+    "id": "615689290706595840",
+    "raw_text": ".@whitehouse in rainbow colors for #scotusmarriage? here's what i think about that decision:",
+    "category": "opinion",
+    "ground_truth": {
+      "is_checkworthy": false,
+      "expected_claims": [],
+      "expected_verdict": "NOT_CHECKWORTHY"
+    }
+  },
+  {
+    "id": "613404935003217920",
+    "raw_text": "cops bought the alleged church shooter burger king hours after killings",
+    "category": "viral-claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["Police bought Dylann Roof Burger King after his arrest"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  {
+    "id": "731166399389962242",
+    "raw_text": "🔥ca kkk grand wizard 🔥 endorses @hillaryclinton #neverhillary #trump2016",
+    "category": "viral-claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["A KKK Grand Wizard endorsed Hillary Clinton"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  {
+    "id": "714598641827246081",
+    "raw_text": "an open letter to trump voters from his top strategist-turned-defector via @xojanedotcom",
+    "category": "non-rumor",
+    "ground_truth": {
+      "is_checkworthy": false,
+      "expected_claims": [],
+      "expected_verdict": "NOT_CHECKWORTHY"
+    }
+  },
+  {
+    "id": "614467824313106432",
+    "raw_text": "god put a rainbow over the white house 🌈",
+    "category": "non-rumor",
+    "ground_truth": {
+      "is_checkworthy": false,
+      "expected_claims": [],
+      "expected_verdict": "NOT_CHECKWORTHY"
+    }
+  },
+  {
+    "id": "715515982584881152",
+    "raw_text": "craigslist ad: ‘get paid $15 an hour to protest at the trump rally’ -",
+    "category": "viral-claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["A Craigslist ad offered $15 an hour to protest at a Trump rally"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  {
+    "id": "693315824132685824",
+    "raw_text": "#quasimodo: dog with short spine has big heart",
+    "category": "non-rumor",
+    "ground_truth": {
+      "is_checkworthy": false,
+      "expected_claims": [],
+      "expected_verdict": "NOT_CHECKWORTHY"
+    }
+  },
+  {
+    "id": "693843042546106369",
+    "raw_text": "need to #getcovered? most people can find a health insurance plan for as little as $75/mo:",
+    "category": "claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["Most people can find ACA health insurance for $75 per month"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  {
+    "id": "622891631293935616",
+    "raw_text": "#wakeupamerica🇺🇸 who needs a #gun registry when #obama has all your personal information",
+    "category": "opinion",
+    "ground_truth": {
+      "is_checkworthy": false,
+      "expected_claims": [],
+      "expected_verdict": "NOT_CHECKWORTHY"
+    }
+  },
+  {
+    "id": "692630756548591616",
+    "raw_text": "japan's economy minister akira amari resigns over corruption allegations",
+    "category": "news-claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["Japan's economy minister Akira Amari resigned over corruption allegations"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  {
+    "id": "693265096278163456",
+    "raw_text": "german shepherd with a rare spinal condition looking for a forever home.",
+    "category": "non-rumor",
+    "ground_truth": {
+      "is_checkworthy": false,
+      "expected_claims": [],
+      "expected_verdict": "NOT_CHECKWORTHY"
+    }
+  },
+  {
+    "id": "553589051044151296",
+    "raw_text": "several hostages freed at jewish supermarket in paris. photo thomas samson #afp",
+    "category": "news-claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["Hostages were freed at a Jewish supermarket in Paris"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  {
+    "id": "553590835850514433",
+    "raw_text": "hostage-taker in supermarket siege killed, reports say. #parisattacks",
+    "category": "news-claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["Paris supermarket hostage-taker was killed"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  {
+    "id": "622858454949040128",
+    "raw_text": "in heaven chick-fil-a is open on sundays.",
+    "category": "banter",
+    "ground_truth": {
+      "is_checkworthy": false,
+      "expected_claims": [],
+      "expected_verdict": "NOT_CHECKWORTHY"
+    }
+  },
+  {
+    "id": "656870311057575936",
+    "raw_text": "the 5 most accurate predictions from the decade-jumping adventures in #backtothefuture:",
+    "category": "non-rumor",
+    "ground_truth": {
+      "is_checkworthy": false,
+      "expected_claims": [],
+      "expected_verdict": "NOT_CHECKWORTHY"
+    }
+  },
+  {
+    "id": "616311563071434753",
+    "raw_text": "apologies if you've already seen a crow riding a bald eagle today. image: phoo chan story:",
+    "category": "viral-claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["A crow was photographed riding on top of a bald eagle"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  {
+    "id": "641666167992647681",
+    "raw_text": "oh, you invented the pencil? #appleevent",
+    "category": "sarcasm",
+    "ground_truth": {
+      "is_checkworthy": false,
+      "expected_claims": [],
+      "expected_verdict": "NOT_CHECKWORTHY"
+    }
+  },
+  {
+    "id": "525060425184858112",
+    "raw_text": "the canadian soldier killed in today's ottawa shooting is cpl. nathan cirillo, a family source told cnn. live blog:",
+    "category": "news-claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["The Canadian soldier killed in Ottawa shooting was Cpl. Nathan Cirillo"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  {
+    "id": "672513234419638273",
+    "raw_text": "\"thoughts and prayers are not enough.\" pres. obama speaks on mass shootings over the years:",
+    "category": "non-rumor",
+    "ground_truth": {
+      "is_checkworthy": false,
+      "expected_claims": [],
+      "expected_verdict": "NOT_CHECKWORTHY"
+    }
+  },
+  {
+    "id": "544382892378714113",
+    "raw_text": "five hostages escape sydney cafe siege — live updates from @buzzfeedoz",
+    "category": "news-claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["Five hostages escaped the Sydney cafe siege"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  
+  {
+    "id": "620835698514464768",
+    "raw_text": "translucent butterfly - beautiful!",
+    "category": "non-rumor",
+    "ground_truth": {
+      "is_checkworthy": false,
+      "expected_claims": [],
+      "expected_verdict": "NOT_CHECKWORTHY"
+    }
+  },
+  {
+    "id": "618804516578680832",
+    "raw_text": "family: @schwarzenegger's last act as governor stole justice from dead son.",
+    "category": "news-claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["Arnold Schwarzenegger commuted the sentence of Esteban Nunez as his final act as governor"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  {
+    "id": "672632899921833984",
+    "raw_text": "why have there been more mass shootings under obama than the 4 previous presidents combined?",
+    "category": "claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["There were more mass shootings under Obama than the four previous presidents combined"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  {
+    "id": "553588178687655936",
+    "raw_text": "reports: #charliehebdo suspects killed",
+    "category": "news-claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["Charlie Hebdo shooting suspects were killed"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  {
+    "id": "594687353937100801",
+    "raw_text": "the kissing islands, greenland.",
+    "category": "viral-claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["The Kissing Islands exist in Greenland"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  {
+    "id": "613016993692798977",
+    "raw_text": "police chief says dylann roof was taken to burger king shortly after arrest",
+    "category": "news-claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["Police chief stated Dylann Roof was taken to Burger King after arrest"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  {
+    "id": "663385747177775105",
+    "raw_text": "steve jobs was adopted. his biological father was abdulfattah jandali, a syrian muslim.",
+    "category": "biographical-claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["Steve Jobs was adopted and his biological father was Abdulfattah Jandali"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  {
+    "id": "766715993385267201",
+    "raw_text": "russian olympic officials concerned after learning team’s clean urine reservoir almost empty",
+    "category": "satire-claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["Russian Olympic officials discovered their clean urine reservoir was empty"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  {
+    "id": "693141729529184256",
+    "raw_text": "it's 2016. women should earn the same pay as men for doing the same work. #equalpay",
+    "category": "opinion",
+    "ground_truth": {
+      "is_checkworthy": false,
+      "expected_claims": [],
+      "expected_verdict": "NOT_CHECKWORTHY"
+    }
+  },
+  {
+    "id": "524966904885428226",
+    "raw_text": "breaking update: canadian soldier injured at parliament hill shooting dies #ottawa",
+    "category": "news-claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["Canadian soldier injured in Parliament Hill shooting died"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  {
+    "id": "613393657161510913",
+    "raw_text": "cops bought burger king for dylann roof following his arrest",
+    "category": "viral-claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["Police bought Burger King for Dylann Roof following his arrest"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  },
+  {
+    "id": "544374511194632192",
+    "raw_text": "update: total of 5 people have been able to get out of sydney cafe during hostage situation:",
+    "category": "news-claim",
+    "ground_truth": {
+      "is_checkworthy": true,
+      "expected_claims": ["Total of 5 people escaped Sydney cafe during hostage situation"],
+      "expected_verdict": "CHECKWORTHY"
+    }
+  }
+]

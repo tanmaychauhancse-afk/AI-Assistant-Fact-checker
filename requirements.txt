@@ -1,0 +1,8 @@
+llama-cpp-python
+spacy
+pydantic
+ddgs
+streamlit
+pynput
+pyperclip
+python-dotenv
